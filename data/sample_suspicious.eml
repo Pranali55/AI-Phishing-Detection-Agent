@@ -1,0 +1,7 @@
+From: IT Support <support@example.test>
+To: employee@example.test
+Subject: Urgent: verify your account
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Your account will be suspended. Verify your password immediately at http://login-example.test/verify

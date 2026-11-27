@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PhishGuard AI</title><link rel="stylesheet" href="/static/styles.css"></head><body>
+<header><div><b>◆ PhishGuard AI</b><small> Defensive Email Security</small></div><span>● Local analysis active</span></header><main>
+<section class="hero"><small>AI-POWERED EMAIL SECURITY</small><h1>Analyze before you trust.</h1><p>Inspect email content, identify phishing indicators and review explainable risk assessments.</p></section>
+<section class="panel"><h2>Email analysis</h2><p>Paste email details. Avoid submitting confidential messages.</p><form id="form">
+<label>Sender<input id="sender" placeholder="security@example.test"></label><label>Subject<input id="subject" placeholder="Urgent: verify your account"></label>
+<label>Email body<textarea id="body" rows="8" required placeholder="Paste email text here..."></textarea></label>
+<label class="check"><input type="checkbox" id="ai"> Add LangGraph/OpenRouter explanation (requires API key)</label><button id="submit">Analyze email →</button></form><p id="error"></p></section>
+<section id="result" class="panel hidden"><h2 id="verdict"></h2><div class="score"><b id="score"></b><span>/100 risk score</span><div class="bar"><i id="bar"></i></div><span id="prob"></span></div><p id="summary"></p><div class="cols"><div><h3>Indicators</h3><ul id="indicators"></ul></div><div><h3>Recommendations</h3><ul id="recommendations"></ul></div></div><h3>URL findings</h3><div id="urls"></div><div id="aiBox" class="hidden"><h3>AI explanation</h3><p id="aiText"></p></div></section>
+<section class="panel"><h2>Recent scans</h2><button id="refresh" class="secondary">Refresh</button><div id="history"></div></section><footer>This tool never visits submitted URLs. Heuristic findings are not a guarantee; human review is required.</footer></main><script src="/static/app.js"></script></body></html>
